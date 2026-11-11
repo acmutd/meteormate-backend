@@ -1,4 +1,3 @@
-
 from datetime import datetime
 from typing import TYPE_CHECKING
 
@@ -9,6 +8,7 @@ from database import ORMBase
 
 if TYPE_CHECKING:
     from models.user import User
+
 
 class Groups(ORMBase):
     __tablename__ = "groups"
